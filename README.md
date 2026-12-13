@@ -13,3 +13,9 @@ Implementation of binary tree data structures, traversals, metrics, and speciali
 * **Header (`binary_trees.h`):** Adds prototype for `binary_tree_insert_left`.
 * **Implementation (`1-binary_tree_insert_left.c`):** Inserts a new left-child under `parent`, shifting any previous left-child down to `new_node->left` and updating its `parent` pointer.
 * **Local test (`1-main.c`):** Optional local test harness (not required in the repository).
+
+## Task 2 — Insert right
+
+* **Header (`binary_trees.h`):** Adds prototype for `binary_tree_insert_right`.
+* **Implementation (`2-binary_tree_insert_right.c`):** Inserts a new right-child under `parent`, shifting any previous right-child down to `new_node->right` and updating its `parent` pointer.
+* **Local test (`2-main.c`):** Optional local test harness (not required in the repository).
