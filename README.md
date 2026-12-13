@@ -19,3 +19,9 @@ Implementation of binary tree data structures, traversals, metrics, and speciali
 * **Header (`binary_trees.h`):** Adds prototype for `binary_tree_insert_right`.
 * **Implementation (`2-binary_tree_insert_right.c`):** Inserts a new right-child under `parent`, shifting any previous right-child down to `new_node->right` and updating its `parent` pointer.
 * **Local test (`2-main.c`):** Optional local test harness (not required in the repository).
+
+## Task 3 — Delete
+
+* **Header (`binary_trees.h`):** Adds prototype for `binary_tree_delete`.
+* **Implementation (`3-binary_tree_delete.c`):** Recursively frees a binary tree in post-order (`left`, then `right`, then current node) and safely handles a `NULL` root.
+* **Local test (`3-main.c`):** Optional local test harness (not required in the repository).
