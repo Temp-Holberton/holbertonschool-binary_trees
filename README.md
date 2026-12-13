@@ -7,3 +7,9 @@ Implementation of binary tree data structures, traversals, metrics, and speciali
 * **Header (`binary_trees.h`):** Defines `struct binary_tree_s` (`binary_tree_t`), `bst_t`, `avl_t`, and `heap_t`, and declares `binary_tree_node`.
 * **Implementation (`0-binary_tree_node.c`):** Allocates a new `binary_tree_t` node via `malloc`, sets `n = value` and `parent = parent`, initializes `left` and `right` to `NULL`, and returns the node pointer (or `NULL` on allocation failure).
 * **Local test (`0-main.c`):** Optional local test harness (not required in the repository).
+
+## Task 1 — Insert left
+
+* **Header (`binary_trees.h`):** Adds prototype for `binary_tree_insert_left`.
+* **Implementation (`1-binary_tree_insert_left.c`):** Inserts a new left-child under `parent`, shifting any previous left-child down to `new_node->left` and updating its `parent` pointer.
+* **Local test (`1-main.c`):** Optional local test harness (not required in the repository).
