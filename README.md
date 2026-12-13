@@ -25,3 +25,9 @@ Implementation of binary tree data structures, traversals, metrics, and speciali
 * **Header (`binary_trees.h`):** Adds prototype for `binary_tree_delete`.
 * **Implementation (`3-binary_tree_delete.c`):** Recursively frees a binary tree in post-order (`left`, then `right`, then current node) and safely handles a `NULL` root.
 * **Local test (`3-main.c`):** Optional local test harness (not required in the repository).
+
+## Task 4 — Is leaf
+
+* **Header (`binary_trees.h`):** Adds prototype for `binary_tree_is_leaf`.
+* **Implementation (`4-binary_tree_is_leaf.c`):** Checks whether a given node has neither a left nor a right child, returning `1` for leaves and `0` for non-leaves or `NULL`.
+* **Local test (`4-main.c`):** Optional local test harness (not required in the repository).
