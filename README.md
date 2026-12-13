@@ -55,3 +55,9 @@ Implementation of binary tree data structures, traversals, metrics, and speciali
 * **Header (`binary_trees.h`):** Adds prototype for `binary_tree_postorder`.
 * **Implementation (`8-binary_tree_postorder.c`):** Traverses a binary tree in post-order (left, right, node), calling `func(tree->n)` when both `tree` and `func` are non-`NULL`.
 * **Local test (`8-main.c`):** Optional local test harness (not required in the repository).
+
+## Task 9 — Height
+
+* **Header (`binary_trees.h`):** Adds prototype for `binary_tree_height`.
+* **Implementation (`9-binary_tree_height.c`):** Computes the edge-based height of a binary tree (`0` for `NULL` or a leaf node) using `-std=gnu89` and Betty style.
+* **Local test (`9-main.c`):** Optional local test harness (not required in the repository).
