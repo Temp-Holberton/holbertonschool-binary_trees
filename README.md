@@ -31,3 +31,27 @@ Implementation of binary tree data structures, traversals, metrics, and speciali
 * **Header (`binary_trees.h`):** Adds prototype for `binary_tree_is_leaf`.
 * **Implementation (`4-binary_tree_is_leaf.c`):** Checks whether a given node has neither a left nor a right child, returning `1` for leaves and `0` for non-leaves or `NULL`.
 * **Local test (`4-main.c`):** Optional local test harness (not required in the repository).
+
+## Task 5 — Is root
+
+* **Header (`binary_trees.h`):** Adds prototype for `binary_tree_is_root`.
+* **Implementation (`5-binary_tree_is_root.c`):** Returns `1` if `node` is non-`NULL` and has `parent == NULL`, otherwise `0`.
+* **Local test (`5-main.c`):** Optional local test harness (not required in the repository).
+
+## Task 6 — Pre-order traversal
+
+* **Header (`binary_trees.h`):** Adds prototype for `binary_tree_preorder`.
+* **Implementation (`6-binary_tree_preorder.c`):** Traverses a binary tree in pre-order (node, left, right), calling `func(tree->n)` when both `tree` and `func` are non-`NULL`.
+* **Local test (`6-main.c`):** Optional local test harness (not required in the repository).
+
+## Task 7 — In-order traversal
+
+* **Header (`binary_trees.h`):** Adds prototype for `binary_tree_inorder`.
+* **Implementation (`7-binary_tree_inorder.c`):** Traverses a binary tree in in-order (left, node, right), calling `func(tree->n)` when both `tree` and `func` are non-`NULL`.
+* **Local test (`7-main.c`):** Optional local test harness (not required in the repository).
+
+## Task 8 — Post-order traversal
+
+* **Header (`binary_trees.h`):** Adds prototype for `binary_tree_postorder`.
+* **Implementation (`8-binary_tree_postorder.c`):** Traverses a binary tree in post-order (left, right, node), calling `func(tree->n)` when both `tree` and `func` are non-`NULL`.
+* **Local test (`8-main.c`):** Optional local test harness (not required in the repository).
